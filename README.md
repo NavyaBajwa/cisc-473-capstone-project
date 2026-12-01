@@ -1,6 +1,6 @@
 # CISC 473 P24: Studying the Effect of Positional Encoding on PatchTST
 
-Navya Bajwa (project lead), Zara Kazi (research lead)), Sara Popovic (engineering lead)
+Navya Bajwa (project lead), Zara Kazi (research lead), Sara Popovic (engineering lead)
 
 This repository is a fork of the official PatchTST code. We reproduce supervised PatchTST/42 (input length 336, patch length 16, stride 8) on ETTh1 and ETTm1. We then compare four ways of giving the encoder position information:
 
